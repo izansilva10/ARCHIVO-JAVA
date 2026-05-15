@@ -1,5 +1,6 @@
 package EsteveHub;
 
-public interface Facturable {
+public interface Facturable 
+{
     double generarFactura();
 }

@@ -1,18 +1,21 @@
 package EsteveHub;
 
-public class Reserva implements Facturable {
+public class Reserva implements Facturable 
+{
     private String client;
     private Espai espai;
     private int dies;
 
-    public Reserva(String client, Espai espai, int dies) {
+    public Reserva(String client, Espai espai, int dies) 
+    {
         this.client = client;
         this.espai = espai;
         if (dies <= 0) throw new IllegalArgumentException("ERROR: Els dies han de ser > 0");
         this.dies = dies;
     }
 
-    public double generarFactura() {
+    public double generarFactura() 
+    {
         return espai.obtenirPreuFinal() * dies;
     }
 

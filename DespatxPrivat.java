@@ -1,19 +1,23 @@
 package EsteveHub;
 
-public class DespatxPrivat extends Espai {
+public class DespatxPrivat extends Espai 
+{
     private int numeroTaules;
 
-    public DespatxPrivat(String id, String nom, double metresQuadrats, double preuBaseDiari, int numeroTaules) {
+    public DespatxPrivat(String id, String nom, double metresQuadrats, double preuBaseDiari, int numeroTaules) 
+    {
         super(id, nom, metresQuadrats, preuBaseDiari);
         this.numeroTaules = numeroTaules;
     }
 
-    public double obtenirPreuFinal() {
+    public double obtenirPreuFinal() 
+    {
         if (numeroTaules > 3) return preuBaseDiari * 1.10;
         else return preuBaseDiari;
     }
 
-    public void imprimirDetalls() {
+    public void imprimirDetalls() 
+    {
         System.out.println("Despatx Privat ID: " + id);
         System.out.println("Nom: " + nom);
         System.out.println("Metres quadrats: " + metresQuadrats);

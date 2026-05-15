@@ -1,15 +1,18 @@
 package EsteveHub;
 
-public class LlocOpenSpace extends Espai {
+public class LlocOpenSpace extends Espai 
+{
     private boolean esFixe;
 
-    public LlocOpenSpace(String id, String nom, double metresQuadrats, double preuBaseDiari, boolean esFixe) {
+    public LlocOpenSpace(String id, String nom, double metresQuadrats, double preuBaseDiari, boolean esFixe) 
+    {
         super(id, nom, metresQuadrats, preuBaseDiari);
         this.esFixe = esFixe;
     }
 
     @Override
-    public double obtenirPreuFinal() {
+    public double obtenirPreuFinal() 
+    {
         if (!esFixe)
             return preuBaseDiari * 0.80;  // 20% descompte
         else
@@ -17,7 +20,8 @@ public class LlocOpenSpace extends Espai {
     }
 
     @Override
-    public void imprimirDetalls() {
+    public void imprimirDetalls() 
+    {
         System.out.println("OpenSpace ID: " + id);
         System.out.println("Nom: " + nom);
         System.out.println("Metres quadrats: " + metresQuadrats);
